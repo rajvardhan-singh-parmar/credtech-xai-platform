@@ -1,0 +1,42 @@
+# ==============================
+# Application Settings
+# ==============================
+APP_NAME=CredTech-XAI-Platform
+APP_ENV=development
+APP_DEBUG=True
+SECRET_KEY=supersecretkey123
+
+# ==============================
+# Database Settings
+# ==============================
+DB_ENGINE=sqlite
+DB_NAME=credtech.db
+DB_USER=
+DB_PASSWORD=
+DB_HOST=
+DB_PORT=
+
+# ==============================
+# API Keys (Replace with real ones)
+# ==============================
+
+# Alpha Vantage (get free key: https://www.alphavantage.co/support/#api-key)
+ALPHAVANTAGE_API_KEY=YOUR_ALPHA_VANTAGE_KEY
+
+# FRED Economic Data (get free key: https://fred.stlouisfed.org/docs/api/api_key.html)
+FRED_API_KEY=YOUR_FRED_API_KEY
+
+# Yahoo Finance (works without key)
+YFINANCE_ENABLED=True
+
+# ==============================
+# Model Settings
+# ==============================
+MODEL_EXPLAINABILITY=True
+ENABLE_SHAP=True
+ENABLE_LIME=True
+
+# ==============================
+# Logging
+# ==============================
+LOG_LEVEL=INFO
